@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="泉の森の木々と引地川の流れのマーク">
+  <path d="M14 6 L22 22 L17 22 L24 34 L10 34 L17 22 L12 22 Z" fill="#166534"/>
+  <path d="M28 10 L35 24 L31 24 L37 34 L25 34 L31 24 L27 24 Z" fill="#15803d"/>
+  <path d="M4 38 Q14 32 24 38 Q34 44 44 38 L44 44 Q34 50 24 44 Q14 38 4 44 Z" fill="#0c6b8a"/>
+  <circle cx="39" cy="10" r="4" fill="#d97706"/>
+</svg>
